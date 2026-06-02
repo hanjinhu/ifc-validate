@@ -33,3 +33,5 @@ docker/backend/*_backup.sh
 
 ### PyCharm ###
 .idea/*
+
+sandbox/.env
