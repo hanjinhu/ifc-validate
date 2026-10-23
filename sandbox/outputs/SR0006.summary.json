@@ -1,0 +1,378 @@
+{
+  "total": 100,
+  "by_outcome_code": {
+    "P00010": 3,
+    "N00010": 66,
+    "X00040": 28,
+    "E00020": 3
+  },
+  "by_severity": {
+    "2": 3,
+    "0": 66,
+    "1": 28,
+    "3": 2,
+    "4": 1
+  },
+  "by_code_and_severity": {
+    "P00010|2": 3,
+    "N00010|0": 66,
+    "X00040|1": 28,
+    "E00020|3": 2,
+    "E00020|4": 1
+  },
+  "populated_field_counts": {
+    "instance_public_id": 2,
+    "observed": 3,
+    "expected": 3,
+    "feature": 97
+  },
+  "non_pass_outcomes": [
+    {
+      "public_id": "o120998129",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "TAS000 - Tessellated Geometry",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o737551438",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "SPS007 - Spatial Containment",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o354104747",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "SPS005 - Simultaneous spatial relationships",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o970658056",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "SPS003 - Correct containment of assemblies",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o587211365",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "SPS002 - Correct spatial breakdown",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o436871292",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "RFT000 - Referents",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o519637837",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "PJS003 - Globally Unique Identifiers",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o369297764",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "PJS000 - Project",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o985851073",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "OJT001 - Object Predefined Type",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o218957691",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "OJP000 - Object placement",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o452064309",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "MAT000 - Materials",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o68617618",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "LOP000 - Local placement",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o918277545",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "IFC102 - Absence of deprecated entities",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o534830854",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "SPS008 - Spatial Container Representations",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o151384163",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "PSE002 - Custom properties and property sets validation",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o767937472",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "PJS101 - Project presence",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o1044090",
+      "outcome_code": "E00020",
+      "severity_in_db": 3,
+      "feature": "IFC431 - Entities in scope for IFC 4X3 Alignment-basedView MVD",
+      "instance_public_id": null,
+      "observed": {
+        "value": [
+          "IfcRelAssignsToActor(#30)",
+          "IfcRelAssignsToActor(#32)"
+        ]
+      },
+      "expected": "There must be less than 1 instance(s) of .IfcRelAssignsToActor. ^excluding subtypes^"
+    },
+    {
+      "public_id": "o234150708",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "IFC106 - Resource entities should be referenced by rooted entity",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o700363944",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "GRF007 - Valid vertical datum CRS type",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o933470562",
+      "outcome_code": "E00020",
+      "severity_in_db": 4,
+      "feature": "GRF004 - Valid EPSG prefix in coordinate reference system",
+      "instance_public_id": "i486274534",
+      "observed": {
+        "schema_identifier": "EPSG:6563 identifies a Projected CRS (NAD83(2011) / Pennsylvania North (ftUS)), not a geodetic datum (or a CRS defined on one)"
+      },
+      "expected": "The value must identify a [geodetic datum]"
+    },
+    {
+      "public_id": "o550023871",
+      "outcome_code": "E00020",
+      "severity_in_db": 3,
+      "feature": "GRF005 - CRS unit type differences",
+      "instance_public_id": "i102827843",
+      "observed": {
+        "schema_identifier": "map conversion scale 0.30480060960121924 does not reflect the value of the project length unit factor 1 divided by the target CRS unit factor 0.30480060960121924"
+      },
+      "expected": "The map conversion scale must be the quotient of the project length units and the target CRS length units"
+    },
+    {
+      "public_id": "o783130489",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "GRF001 - Identical coordinate operations",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o399683798",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "GEM052 - Correct geometric subcontexts",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o16237107",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "GRF000 - Georeferencing",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o865897034",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "GEM051 - Presence of Geometric Context",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o414876815",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "CTX000 - Presentation colours and textures",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o881090051",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "BLT000 - Built Elements",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o347303287",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "ASM000 - Composed elements",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o979049613",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "GEM004 - Constraints on representation identifiers",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o445262849",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "GEM003 - Unique Representation Identifier",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o77009175",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "IFC101 - Only official IFC versions allowed",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    }
+  ],
+  "file": "SR0006.ifc",
+  "file_size_bytes": 47110917,
+  "request_public_id": "r529364855",
+  "final_status": "COMPLETED",
+  "poll_elapsed_s": 170.0,
+  "total_elapsed_s": 178.8,
+  "status_history": [
+    [
+      0.4,
+      "INITIATED",
+      0
+    ],
+    [
+      15.8,
+      "INITIATED",
+      20
+    ],
+    [
+      77.4,
+      "INITIATED",
+      35
+    ],
+    [
+      92.9,
+      "INITIATED",
+      55
+    ],
+    [
+      123.8,
+      "INITIATED",
+      65
+    ],
+    [
+      139.2,
+      "INITIATED",
+      85
+    ],
+    [
+      170.0,
+      "COMPLETED",
+      100
+    ]
+  ],
+  "reported_total": 100,
+  "request": {
+    "model_public_id": "m176304198",
+    "file": "/files/SR0006_qjin60H.ifc",
+    "status": "COMPLETED",
+    "completed": "2026-10-23T14:04:43.393335Z",
+    "updated": "2026-10-23T14:04:43.393356Z",
+    "file_name": "SR0006.ifc",
+    "size": 47110917,
+    "started": "2026-10-23T14:01:54.229929Z",
+    "channel": "API",
+    "file_removed": null,
+    "public_id": "r529364855",
+    "progress": 100,
+    "created": "2026-10-23T14:01:53.878536Z"
+  }
+}
