@@ -1,0 +1,78 @@
+{
+  "total": 3,
+  "by_outcome_code": {
+    "X00040": 1,
+    "E00001": 1,
+    "P00010": 1
+  },
+  "by_severity": {
+    "1": 1,
+    "4": 1,
+    "2": 1
+  },
+  "by_code_and_severity": {
+    "X00040|1": 1,
+    "E00001|4": 1,
+    "P00010|2": 1
+  },
+  "populated_field_counts": {
+    "instance_public_id": 0,
+    "observed": 1,
+    "expected": 0,
+    "feature": 1
+  },
+  "non_pass_outcomes": [
+    {
+      "public_id": "o766347375",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "IFC101 - Only official IFC versions allowed",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o382900684",
+      "outcome_code": "E00001",
+      "severity_in_db": 4,
+      "feature": null,
+      "instance_public_id": null,
+      "observed": "On line 18 column 40:\nUnexpected $end ('')\nExpecting one of APOSTROPHE DBLQUOTE DOT INT LPAR NONE REAL STAR\n00018 | #11=IFCPROJECT('0YvctVUKr0kugbFTf53O9L',\n                                               ^",
+      "expected": null
+    }
+  ],
+  "file": "broken/truncated.ifc",
+  "file_size_bytes": 678,
+  "request_public_id": "r296258237",
+  "final_status": "COMPLETED",
+  "poll_elapsed_s": 11.2,
+  "total_elapsed_s": 12.0,
+  "status_history": [
+    [
+      0.4,
+      "INITIATED",
+      0
+    ],
+    [
+      11.2,
+      "COMPLETED",
+      100
+    ]
+  ],
+  "reported_total": 3,
+  "request": {
+    "model_public_id": "m943197580",
+    "file": "/files/truncated_VqCd0VM.ifc",
+    "status": "COMPLETED",
+    "completed": "2026-10-23T14:32:40.680166Z",
+    "updated": "2026-10-23T14:32:40.680182Z",
+    "file_name": "truncated.ifc",
+    "size": 678,
+    "started": "2026-10-23T14:32:31.034445Z",
+    "channel": "API",
+    "file_removed": null,
+    "public_id": "r296258237",
+    "progress": 100,
+    "created": "2026-10-23T14:32:30.969818Z"
+  }
+}

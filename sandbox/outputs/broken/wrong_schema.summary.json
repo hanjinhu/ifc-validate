@@ -1,0 +1,74 @@
+{
+  "total": 3,
+  "by_outcome_code": {
+    "E00020": 1,
+    "P00010": 2
+  },
+  "by_severity": {
+    "4": 1,
+    "2": 2
+  },
+  "by_code_and_severity": {
+    "E00020|4": 1,
+    "P00010|2": 2
+  },
+  "populated_field_counts": {
+    "instance_public_id": 0,
+    "observed": 1,
+    "expected": 1,
+    "feature": 1
+  },
+  "non_pass_outcomes": [
+    {
+      "public_id": "o261356548",
+      "outcome_code": "E00020",
+      "severity_in_db": 4,
+      "feature": "IFC101 - Only official IFC versions allowed",
+      "instance_public_id": null,
+      "observed": {
+        "schema_identifier": "IFC9X9"
+      },
+      "expected": {
+        "oneOf": [
+          "IFC2X3",
+          "IFC4",
+          "IFC4X3_ADD2"
+        ]
+      }
+    }
+  ],
+  "file": "broken/wrong_schema.ifc",
+  "file_size_bytes": 927,
+  "request_public_id": "r63151619",
+  "final_status": "COMPLETED",
+  "poll_elapsed_s": 11.2,
+  "total_elapsed_s": 12.1,
+  "status_history": [
+    [
+      0.4,
+      "INITIATED",
+      0
+    ],
+    [
+      11.2,
+      "COMPLETED",
+      100
+    ]
+  ],
+  "reported_total": 3,
+  "request": {
+    "model_public_id": "m710090962",
+    "file": "/files/wrong_uWAJ7w0.ifc",
+    "status": "COMPLETED",
+    "completed": "2026-10-23T14:33:19.594228Z",
+    "updated": "2026-10-23T14:33:19.594244Z",
+    "file_name": "wrong_schema.ifc",
+    "size": 927,
+    "started": "2026-10-23T14:33:10.012506Z",
+    "channel": "API",
+    "file_removed": null,
+    "public_id": "r63151619",
+    "progress": 100,
+    "created": "2026-10-23T14:33:09.944389Z"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "request": {
+    "model_public_id": "m710090962",
+    "file": "/files/wrong_uWAJ7w0.ifc",
+    "status": "COMPLETED",
+    "completed": "2026-10-23T14:33:19.594228Z",
+    "updated": "2026-10-23T14:33:19.594244Z",
+    "file_name": "wrong_schema.ifc",
+    "size": 927,
+    "started": "2026-10-23T14:33:10.012506Z",
+    "channel": "API",
+    "file_removed": null,
+    "public_id": "r63151619",
+    "progress": 100,
+    "created": "2026-10-23T14:33:09.944389Z"
+  },
+  "outcomes": [
+    {
+      "expected": {
+        "oneOf": [
+          "IFC2X3",
+          "IFC4",
+          "IFC4X3_ADD2"
+        ]
+      },
+      "validation_task_public_id": "t16019216",
+      "updated": null,
+      "feature_version": 1,
+      "instance_public_id": null,
+      "observed": {
+        "schema_identifier": "IFC9X9"
+      },
+      "outcome_code": "E00020",
+      "feature": "IFC101 - Only official IFC versions allowed",
+      "public_id": "o261356548",
+      "severity_in_db": 4,
+      "created": "2026-10-23T14:33:18.848752Z"
+    },
+    {
+      "expected": null,
+      "validation_task_public_id": "t632572525",
+      "updated": null,
+      "feature_version": null,
+      "instance_public_id": null,
+      "observed": null,
+      "outcome_code": "P00010",
+      "feature": null,
+      "public_id": "o877909857",
+      "severity_in_db": 2,
+      "created": "2026-10-23T14:33:17.561660Z"
+    },
+    {
+      "expected": null,
+      "validation_task_public_id": "t865679143",
+      "updated": null,
+      "feature_version": null,
+      "instance_public_id": null,
+      "observed": null,
+      "outcome_code": "P00010",
+      "feature": null,
+      "public_id": "o494463166",
+      "severity_in_db": 2,
+      "created": "2026-10-23T14:33:16.403848Z"
+    }
+  ]
+}

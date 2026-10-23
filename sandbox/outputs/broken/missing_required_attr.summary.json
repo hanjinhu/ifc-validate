@@ -1,0 +1,236 @@
+{
+  "total": 100,
+  "by_outcome_code": {
+    "X00040": 13,
+    "N00010": 81,
+    "E00020": 3,
+    "E00002": 1,
+    "P00010": 2
+  },
+  "by_severity": {
+    "1": 13,
+    "0": 81,
+    "3": 1,
+    "4": 3,
+    "2": 2
+  },
+  "by_code_and_severity": {
+    "X00040|1": 13,
+    "N00010|0": 81,
+    "E00020|3": 1,
+    "E00002|4": 1,
+    "E00020|4": 2,
+    "P00010|2": 2
+  },
+  "populated_field_counts": {
+    "instance_public_id": 4,
+    "observed": 3,
+    "expected": 3,
+    "feature": 98
+  },
+  "non_pass_outcomes": [
+    {
+      "public_id": "o989472339",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "SPS008 - Spatial Container Representations",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o222578957",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "PJS101 - Project presence",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o688792193",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "IFC106 - Resource entities should be referenced by rooted entity",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o538452120",
+      "outcome_code": "E00020",
+      "severity_in_db": 3,
+      "feature": "GEM052 - Correct geometric subcontexts",
+      "instance_public_id": "i783948677",
+      "observed": {
+        "schema_identifier": "empty"
+      },
+      "expected": {
+        "schema_identifier": "not empty"
+      }
+    },
+    {
+      "public_id": "o155005429",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "GEM051 - Presence of Geometric Context",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o237771974",
+      "outcome_code": "E00002",
+      "severity_in_db": 4,
+      "feature": "{\"type\": \"schema\", \"attribute\": \"IfcWall.GlobalId\"}",
+      "instance_public_id": "i633608604",
+      "observed": "Attribute not optional",
+      "expected": null
+    },
+    {
+      "public_id": "o470878592",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "VER000 - Versioning and revision control",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o703985210",
+      "outcome_code": "E00020",
+      "severity_in_db": 4,
+      "feature": "SPS007 - Spatial Containment",
+      "instance_public_id": "i633608604",
+      "observed": null,
+      "expected": "a *required* relationship .IfcRelContainedInSpatialStructure. to .IfcElement. from .IfcSpatialStructureElement."
+    },
+    {
+      "public_id": "o320538519",
+      "outcome_code": "E00020",
+      "severity_in_db": 4,
+      "feature": "SPS005 - Simultaneous spatial relationships",
+      "instance_public_id": "i633608604",
+      "observed": {
+        "value": 0
+      },
+      "expected": "^Exactly^ 1 of the following relationships must be non-empty: 'Nests', 'Decomposes', 'ContainedInStructure', 'AdheresToElement', 'VoidsElements'"
+    },
+    {
+      "public_id": "o553645137",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "SPS002 - Correct spatial breakdown",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o486071609",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "PJS003 - Globally Unique Identifiers",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o335731536",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "PJS000 - Project",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o185391463",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "OJP000 - Object placement",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o35051390",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "LOP000 - Local placement",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o884711317",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "IFC102 - Absence of deprecated entities",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o215777497",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "BLT000 - Built Elements",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    },
+    {
+      "public_id": "o795143312",
+      "outcome_code": "X00040",
+      "severity_in_db": 1,
+      "feature": "IFC101 - Only official IFC versions allowed",
+      "instance_public_id": null,
+      "observed": null,
+      "expected": null
+    }
+  ],
+  "file": "broken/missing_required_attr.ifc",
+  "file_size_bytes": 975,
+  "request_public_id": "r830045001",
+  "final_status": "COMPLETED",
+  "poll_elapsed_s": 22.0,
+  "total_elapsed_s": 24.1,
+  "status_history": [
+    [
+      0.4,
+      "INITIATED",
+      0
+    ],
+    [
+      11.1,
+      "INITIATED",
+      35
+    ],
+    [
+      16.6,
+      "INITIATED",
+      85
+    ],
+    [
+      22.0,
+      "COMPLETED",
+      100
+    ]
+  ],
+  "reported_total": 100,
+  "request": {
+    "model_public_id": "m476984344",
+    "file": "/files/missing_FGxD05l.ifc",
+    "status": "COMPLETED",
+    "completed": "2026-10-23T14:33:53.877764Z",
+    "updated": "2026-10-23T14:33:53.877780Z",
+    "file_name": "missing_required_attr.ifc",
+    "size": 975,
+    "started": "2026-10-23T14:33:36.761395Z",
+    "channel": "API",
+    "file_removed": null,
+    "public_id": "r830045001",
+    "progress": 100,
+    "created": "2026-10-23T14:33:36.696759Z"
+  }
+}
