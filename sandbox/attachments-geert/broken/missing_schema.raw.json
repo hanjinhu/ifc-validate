@@ -1,0 +1,32 @@
+{
+  "request": {
+    "model_public_id": "m93537653",
+    "file": "/files/missing_nnn5khS.ifc",
+    "status": "COMPLETED",
+    "completed": "2026-10-23T14:33:30.110126Z",
+    "updated": "2026-10-23T14:33:30.110143Z",
+    "file_name": "missing_schema.ifc",
+    "size": 905,
+    "started": "2026-10-23T14:33:23.355914Z",
+    "channel": "API",
+    "file_removed": null,
+    "public_id": "r446598310",
+    "progress": 100,
+    "created": "2026-10-23T14:33:23.288051Z"
+  },
+  "outcomes": [
+    {
+      "expected": null,
+      "validation_task_public_id": "t83592744",
+      "updated": null,
+      "feature_version": null,
+      "instance_public_id": null,
+      "observed": "On line 5 column 1:\nUnexpected endsec ('ENDSEC')\nExpecting FILE_SCHEMA\n00005 | \n        ^",
+      "outcome_code": "E00001",
+      "feature": null,
+      "public_id": "o644803239",
+      "severity_in_db": 4,
+      "created": "2026-10-23T14:33:29.753364Z"
+    }
+  ]
+}
